@@ -1,6 +1,6 @@
 {
  "errors": {},
- "pick_bot": "chronos",
- "pick_key": "2026-12-01|ENTRY|QQQ|Phase2_MiddayPin_CreditSpread|90",
- "pick_ts": "2026-12-01T11:01:53.816745-05:00"
+ "pick_bot": null,
+ "pick_key": null,
+ "pick_ts": "2026-12-01T11:06:13.060799-05:00"
 }
