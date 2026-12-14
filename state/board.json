@@ -1,6 +1,6 @@
 {
  "errors": {},
- "pick_bot": null,
- "pick_key": null,
- "pick_ts": "2026-12-11T10:00:27.985706-05:00"
+ "pick_bot": "chronos",
+ "pick_key": "2026-12-14|ENTRY|META|Phase2_MiddayPin_CreditSpread|110",
+ "pick_ts": "2026-12-14T11:21:51.954552-05:00"
 }
